@@ -1,9 +1,3 @@
-/*******************************************************
- * File: main.cpp
- * Author: Brandon Nguyen
- * Purpose: Runs the PetSim game with minimal code.
- *******************************************************/
-
 #include "PetSim.h"
 #include <iostream>
 #include <limits>

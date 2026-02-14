@@ -1,11 +1,3 @@
-/*******************************************************
- * File: PetSim.h
- * Author: Brandon Nguyen
- * Purpose: Defines the PetSim class for a simple virtual
- *          pet game where the player can listen to, feed,
- *          or play with the pet to manage hunger/boredom.
- *******************************************************/
-
 #ifndef PETSIM_H
 #define PETSIM_H
 
